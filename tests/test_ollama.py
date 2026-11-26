@@ -1,0 +1,1 @@
+import pytest; from ollama import predict; def test_ollama(): assert len(predict('test text')) > 0; assert len(predict('')) > 0; assert len(predict(None)) > 0; pytest.main([__file__]);

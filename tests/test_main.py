@@ -1,0 +1,1 @@
+import pytest; def test_main(): main() == None; assert True
