@@ -1,1 +1,0 @@
-import torch; from transformers import AutoModelForSequenceClassification, AutoTokenizer; model = AutoModelForSequenceClassification.from_pretrained('your-ollama-model-name'); tokenizer = AutoTokenizer.from_pretrained('your-ollama-model-name'); def predict(text): return model(tokenizer.encode(text, return_tensors='pt')).predict_classes().item(); return predict
